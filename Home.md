@@ -1,3 +1,5 @@
+正在翻译中，脑子一抽，就想搞个中文的APM wiki。
+
 ## [介绍](https://github.com/msnrooon/ardupilot_wiki/wiki/介绍)
 * ### [介绍](https://github.com/msnrooon/ardupilot_wiki/wiki/%E4%BB%8B%E7%BB%8D#%E4%BB%8B%E7%BB%8D)
 * ### [主要特征](https://github.com/msnrooon/ardupilot_wiki/wiki/%E4%BB%8B%E7%BB%8D#%E4%B8%BB%E8%A6%81%E7%89%B9%E5%BE%81)
