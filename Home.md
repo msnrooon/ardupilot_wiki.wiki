@@ -6,7 +6,7 @@
 * ### [入门](https://github.com/msnrooon/ardupilot_wiki/wiki/%E4%BB%8B%E7%BB%8D#%E5%85%A5%E9%97%A8)
 * ### [了解更多关于多旋翼](https://github.com/msnrooon/ardupilot_wiki/wiki/%E4%BB%8B%E7%BB%8D#%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A%E5%85%B3%E4%BA%8E%E5%A4%9A%E6%97%8B%E7%BF%BC)
 ## [首次设置](https://github.com/msnrooon/ardupilot_wiki/wiki/%E9%A6%96%E6%AC%A1%E8%AE%BE%E7%BD%AE)
-* ### [安装Mission Planner地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E9%A6%96%E6%AC%A1%E8%AE%BE%E7%BD%AE#%E5%AE%89%E8%A3%85mission-planner%E5%9C%B0%E9%9D%A2%E7%AB%99)
+* ### [安装Mission Planner地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E5%AE%89%E8%A3%85Mission-Planner%E5%9C%B0%E9%9D%A2%E7%AB%99)
 # 第一次飞行
 # 高级配置
 # 任务计划
