@@ -8,6 +8,7 @@
 ## [首次设置](https://github.com/msnrooon/ardupilot_wiki/wiki/%E9%A6%96%E6%AC%A1%E8%AE%BE%E7%BD%AE)
 * ### [安装Mission Planner地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E5%AE%89%E8%A3%85Mission-Planner%E5%9C%B0%E9%9D%A2%E7%AB%99)
 * ### [组装说明](https://github.com/msnrooon/ardupilot_wiki/wiki/%E7%BB%84%E8%A3%85%E8%AF%B4%E6%98%8E)
+* 
 # 第一次飞行
 # 高级配置
 # 任务计划
