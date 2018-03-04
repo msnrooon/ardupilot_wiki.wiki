@@ -15,6 +15,7 @@
 
 接下来打开Mission Planner，使用屏幕右上角的下拉框设置连接端口和数据速率。
 ![选择端口](https://github.com/msnrooon/ardupilot_wiki/blob/master/images/MisionPlanner_ConnectButton.png)
+
 通过USB或者数传连接飞控后，电脑会分配一个COM口，会显示在这个下拉菜单中（上图中COM4，实际编号无所谓），连接的速率也会被自动设置，如果没有，可以自行设置，一般通过USB连接，速率为115200，通过数传连接的，速率为57600.
 
 选择好端口和速率后，点击旁边的连接按钮来连接到飞控，连接成功后，Mission Planner会自动从飞控下载设置数据，连接按钮会变成断开连接按钮，如下图所示：
