@@ -9,7 +9,7 @@
 * ### [安装Mission Planner地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E5%AE%89%E8%A3%85Mission-Planner%E5%9C%B0%E9%9D%A2%E7%AB%99)
 * ### [组装说明](https://github.com/msnrooon/ardupilot_wiki/wiki/%E7%BB%84%E8%A3%85%E8%AF%B4%E6%98%8E)
 * ### [加载固件](https://github.com/msnrooon/ardupilot_wiki/wiki/%E5%8A%A0%E8%BD%BD%E5%9B%BA%E4%BB%B6)
-* ### [连接地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E5%B0%86Mission-Planner%E8%BF%9E%E6%8E%A5%E5%88%B0%E9%A3%9E%E6%8E%A7)
+* ### [连接地面站](https://github.com/msnrooon/ardupilot_wiki/wiki/%E8%BF%9E%E6%8E%A5%E5%9C%B0%E9%9D%A2%E7%AB%99)
 # 第一次飞行
 # 高级配置
 # 任务计划
